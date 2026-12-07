@@ -79,6 +79,66 @@ code{font-family:"Google Sans Code",monospace;background:#f1f3ee;padding:2px 6px
 .flow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}.flow span{background:var(--soft);padding:9px 14px;border-radius:12px;font-weight:500}
 .field{display:grid;gap:6px;margin-bottom:12px}.field input{border:1px solid #d9dcd5;border-radius:12px;padding:10px 12px;background:#fff}
 @media(max-width:1000px){.app{height:auto}.dash{grid-template-columns:1fr}.c1,.c2,.c3{min-height:auto}.chart{min-height:220px}.pair,.grid2{grid-template-columns:1fr;height:auto}.grow{flex:none}}
+
+/* ===== TRANG CHỦ (VƯỜN THÔNG MINH) ===== */
+:root{--or:#e8501a;--or2:#ff7a3c}
+.tab.hm{flex:none;min-height:auto;gap:12px}
+.hm-glass{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:20px}
+.hm-hero{position:relative;border-radius:22px;overflow:hidden;min-height:330px;padding:24px 26px;color:#fff;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr) minmax(0,1fr);gap:18px;
+ background:linear-gradient(180deg,#d4f0ee 0,#b5d6c0 38%,#5e9a34 62%,#3f7a22 100%) center/cover no-repeat}
+.hm-l{display:flex;flex-direction:column;justify-content:flex-end;gap:14px;min-width:0}
+.hm-title{font-size:clamp(40px,5vw,74px);line-height:.95;font-weight:600;letter-spacing:-.03em;width:min-content;text-shadow:0 2px 18px rgba(0,0,0,.22)}
+.hm-title[contenteditable]:focus{background:rgba(255,255,255,.15)}
+.hm-st{display:flex;gap:16px;font-size:12px;text-shadow:0 1px 6px rgba(0,0,0,.35);flex-wrap:wrap}
+.hm-mid{position:relative;min-height:200px}
+.hm-adv{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:rgba(255,255,255,.72);color:var(--ink);backdrop-filter:blur(6px);padding:9px 18px;border-radius:99px;font-weight:600;white-space:nowrap}
+.hm-pt{padding:18px 20px;display:flex;flex-direction:column;gap:12px}
+.hm-pth{display:flex;justify-content:space-between;align-items:center;gap:8px}.hm-pth b{font-size:19px;font-weight:600}.hm-pth span{font-size:13px;opacity:.9;white-space:nowrap}
+.hm-ptb{display:flex;gap:6px;align-items:flex-start}
+.hm-y{display:flex;flex-direction:column;justify-content:space-between;height:112px;font-size:11px;opacity:.85;width:14px}
+.hm-ptc{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer;min-width:0}
+.hm-bw{height:112px;width:38px;display:flex;align-items:flex-end}
+.hm-bw i{display:block;width:100%;border-radius:99px;background:rgba(255,255,255,.82);transition:.25s}
+.hm-ptc.on .hm-bw i{background:linear-gradient(180deg,var(--or2),var(--or))}
+.hm-hp{background:rgba(255,255,255,.8);color:var(--ink);border-radius:99px;padding:3px 10px;font-size:12px;min-width:34px;text-align:center}
+.hm-ptc.on .hm-hp{background:var(--or);color:#fff;font-weight:600}
+.hm-ptc small{font-size:12px;opacity:.9}.hm-ptc.on small{font-weight:700;opacity:1}
+.hm-bot{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:12px;align-items:start}
+.hm-bk{padding:6px 4px;min-width:0}
+.hm-bkh{display:flex;align-items:center;gap:14px;margin-bottom:8px;flex-wrap:wrap}
+.hm-bkh h3{font-size:20px;font-weight:500}
+.hm-plus{width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:20px;color:#666}
+.hm-bkh input{flex:1;min-width:140px;border:0;border-left:1px solid #d5d9d0;background:transparent;padding:6px 12px;outline:0}
+.hm-mo{font-size:11px;color:var(--mute);margin:14px 0 8px;letter-spacing:.04em}
+.hm-row{display:grid;grid-template-columns:84px 190px minmax(0,1fr) auto;align-items:center;background:rgba(255,255,255,.55);border-radius:16px;padding:11px 14px;margin-bottom:8px;gap:0}
+.hm-row.inv{background:#fff}
+.hm-d{text-align:center;display:grid;gap:2px;padding-right:12px;border-right:1px solid #dde0d9}.hm-d small{color:var(--mute);font-size:13px}.hm-d b{font-size:20px;font-weight:500}.hm-d.hot small,.hm-d.hot b{color:var(--or)}
+.hm-tl{padding:0 14px;display:grid;gap:8px;font-size:13px;border-right:1px solid #dde0d9}
+.hm-tm{display:flex;align-items:center;gap:10px;padding-left:14px;min-width:0}
+.hm-av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:600;flex:none;font-size:17px}
+.hm-av.n{background:#e1e5dc;color:#333;margin-left:-18px;font-weight:500;font-size:13px}
+.hm-tm b{font-weight:600;font-size:14px}
+.hm-tag{font-style:normal;font-size:10px;font-weight:600;background:#1b2314;color:#fff;border-radius:99px;padding:2px 8px;margin-left:6px;vertical-align:1px}.hm-tag.u{background:#c9cdc5;color:#fff}
+.hm-ac{display:flex;gap:18px;padding:0 8px}.hm-ac button{font-size:17px}
+.hm-acc{background:linear-gradient(180deg,var(--or2),var(--or));color:#fff;font-weight:600;border-radius:99px;padding:14px 34px;font-size:15px;box-shadow:0 6px 16px rgba(232,80,26,.3)}
+.hm-co{background:rgba(255,255,255,.7);border-radius:24px;padding:18px}
+.hm-coh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.hm-coh h3{font-size:19px;font-weight:500}
+.hm-ex{width:40px;height:40px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.hm-cob{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:14px}
+.hm-map{aspect-ratio:3/4;border-radius:30px;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#8cbf5a 0,#4e8a2a 55%,#2f5f1a 100%);display:grid;place-items:center;text-align:center;color:#fff;font-size:12px;padding:12px}
+.hm-map img{width:100%;height:100%;object-fit:cover;display:block}
+.hm-ss{display:grid;align-content:space-around;gap:10px}
+.hm-ss div{border-bottom:1px solid #e3e6df;padding-bottom:10px;font-size:12px;color:var(--mute)}.hm-ss div:last-child{border:0}
+.hm-ss b{display:block;font-size:23px;font-weight:600;color:var(--ink);margin-top:3px}.hm-ss b small{font-size:13px;font-weight:500}
+.hm-pl{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:10px 12px;margin-top:12px}
+.hm-pl .hm-av{background:#e9f4d8}.hm-pl>div:nth-child(2){flex:1;min-width:0}.hm-pl b{display:block}
+.hm-pl .k{text-align:center;padding-left:10px;border-left:1px solid #e3e6df;font-size:11px;color:var(--mute)}.hm-pl .k b{font-size:14px;color:var(--ink)}
+/* cài đặt ảnh */
+.up-prev{aspect-ratio:16/6;border-radius:14px;background:var(--soft) center/cover no-repeat;display:grid;place-items:center;color:var(--mute);margin:10px 0;overflow:hidden}
+.up-prev.m{aspect-ratio:4/3;background-size:contain}
+.up-act{display:flex;gap:8px;flex-wrap:wrap}.up-act input{display:none}
+.btn.ghost{background:var(--soft)}
+@media(max-width:1000px){.hm-hero,.hm-bot{grid-template-columns:1fr}.hm-mid{min-height:120px}.hm-row{grid-template-columns:70px 1fr;row-gap:10px}.hm-tl{border:0}.hm-tm,.hm-ac,.hm-acc{grid-column:1/-1;padding-left:0}}
 </style>
 </head>
 <body>
@@ -88,8 +148,10 @@ code{font-family:"Google Sans Code",monospace;background:#f1f3ee;padding:2px 6px
   <header class="top">
     <div class="logo">ESP32 Hub</div>
     <div class="pills">
+      <button :class="{on:tab==='home'}" @click="tab='home'">{{T('tHome')}}</button>
       <button :class="{on:tab==='dash'}" @click="tab='dash'">{{T('tDash')}}</button>
       <button :class="{on:tab==='project'}" @click="tab='project'">{{T('tProj')}}</button>
+      <button :class="{on:tab==='img'}" @click="tab='img'">{{T('tImg')}}</button>
     </div>
     <div class="right">
       <button class="lang" @click="toggleLang">{{lang==='vi'?'VI · EN':'EN · VI'}}</button>
@@ -203,7 +265,7 @@ code{font-family:"Google Sans Code",monospace;background:#f1f3ee;padding:2px 6px
    </section>
 
    <!-- ===== TAB 2: TỔNG QUAN DỰ ÁN (bấm vào chữ để sửa) ===== -->
-   <section class="tab" v-else>
+   <section class="tab" v-else-if="tab==='project'">
     <h2 class="pg" contenteditable @blur="saveText('pName',$event)">{{txt('pName')}}</h2>
     <p class="sub" contenteditable style="margin:4px 0 14px" @blur="saveText('pDesc',$event)">{{txt('pDesc')}}</p>
     <div class="grid2">
@@ -221,6 +283,95 @@ code{font-family:"Google Sans Code",monospace;background:#f1f3ee;padding:2px 6px
         <div class="field"><label>{{T('sBase')}}</label><input v-model="form.base"></div>
         <div class="field"><label>{{T('sGas')}}</label><input type="number" v-model="form.gasTh"></div>
         <button class="btn" @click="saveSettings">{{T('save')}}</button>
+      </div>
+    </div>
+   </section>
+
+   <!-- ===== TAB TRANG CHỦ: QUẢN LÝ VƯỜN THÔNG MINH ===== -->
+   <section class="tab hm" v-else-if="tab==='home'">
+    <div class="hm-hero" :style="imgs.cover?{backgroundImage:'url('+imgs.cover+')'}:{}">
+      <div class="hm-l">
+        <h1 class="hm-title" contenteditable @blur="saveText('hTitle',$event)">{{txt('hTitle')}}</h1>
+        <div class="hm-st"><span>🌱 24 {{T('hPlants')}}</span><span>💧 1.2k {{T('hLiter')}}</span><span>☀ 8h {{T('hSun')}}</span></div>
+      </div>
+      <div class="hm-glass hm-mid"><span class="hm-adv">🌿 {{T('hLevel')}}</span></div>
+      <div class="hm-glass hm-pt">
+        <div class="hm-pth"><b>{{T('hPract')}}</b><span>{{T('hWk')}} ▾</span></div>
+        <div class="hm-ptb">
+          <div class="hm-y"><span v-for="i in [4,3,2,1]">{{i}}</span></div>
+          <div class="hm-ptc" v-for="(h,i) in PRACT" :key="i" :class="{on:pday===i}" @click="pday=i">
+            <div class="hm-bw"><i v-if="h" :style="{height:(h/4*100)+'%'}"></i></div>
+            <span class="hm-hp">{{h?h+'x':'-'}}</span>
+            <small>{{T('wd5')[i]}}</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hm-bot">
+      <div class="hm-bk">
+        <div class="hm-bkh">
+          <span class="hm-plus">+</span><h3>{{T('hBook')}}</h3>
+          <input v-model="bq" :placeholder="T('hSearch')">
+          <span class="muted">{{T('hMore')}} ▸</span>
+        </div>
+        <template v-for="g in bookGroups" :key="g.mo.en">
+          <div class="hm-mo">{{g.mo[lang]}}</div>
+          <div class="hm-row" v-for="b in g.items" :key="b.id" :class="{inv:b.invite}">
+            <div class="hm-d" :class="{hot:b.hot}"><small>{{T('wd7')[b.dw]}}</small><b>{{b.d}}</b></div>
+            <div class="hm-tl"><div>🕒 {{b.time}}</div><div>📍 {{b.loc[lang]}}</div></div>
+            <div class="hm-tm" v-if="!b.invite">
+              <span class="hm-av" :style="{background:b.c}">{{b.ic}}</span><span class="hm-av n">+{{b.n}}</span>
+              <div><b>{{b.name[lang]}}</b><em class="hm-tag" :class="{u:!b.paid}">{{b.paid?T('paid'):T('unpaid')}}</em>
+                <div class="muted">{{b.cf}} {{T('hConf')}}</div></div>
+            </div>
+            <div class="hm-tm" v-else>
+              <span class="hm-av" :style="{background:b.c}">{{b.ic}}</span>
+              <div><b>{{b.from[lang]}}</b> <span class="muted">▸ {{b.name[lang]}}</span><div class="muted">💬 {{T('hInv')}}</div></div>
+            </div>
+            <div class="hm-ac" v-if="!b.invite"><button>+</button><button>✎</button></div>
+            <button v-else class="hm-acc" @click="accepted=!accepted">{{accepted?T('hAccepted'):T('hAccept')}}</button>
+          </div>
+        </template>
+      </div>
+
+      <div class="hm-co">
+        <div class="hm-coh"><h3>{{T('hCourse')}} ▾</h3><span class="hm-ex">⤢</span></div>
+        <div class="hm-cob">
+          <div class="hm-map"><img v-if="imgs.map" :src="imgs.map" alt=""><span v-else>{{T('hNoMap')}}</span></div>
+          <div class="hm-ss">
+            <div>{{T('hDist')}}<b>320 <small>{{T('hYards')}}</small></b></div>
+            <div>{{T('hPutt')}}<b>{{fmt(s.humi,'',0)}} <small>{{T('hPutts')}}</small></b></div>
+            <div>{{T('hFw')}}<b>80%</b></div>
+          </div>
+        </div>
+        <div class="hm-pl">
+          <span class="hm-av">🍅</span>
+          <div><b>{{T('hPlant')}}</b><span class="muted">{{T('hZone')}}</span></div>
+          <div class="k"><b>70%</b>{{T('hSoil')}}</div><div class="k"><b>4</b>{{T('hStrokes')}}</div>
+        </div>
+      </div>
+    </div>
+   </section>
+
+   <!-- ===== TAB CÀI ĐẶT ẢNH ===== -->
+   <section class="tab" v-else>
+    <h2 class="pg">{{T('sImgT')}}</h2>
+    <p class="sub" style="margin:4px 0 14px">{{T('sImgD')}}</p>
+    <div class="grid2">
+      <div class="card"><h3>{{T('sCover')}}</h3><p class="muted">{{T('sCoverD')}}</p>
+        <div class="up-prev" :style="imgs.cover?{backgroundImage:'url('+imgs.cover+')'}:{}"><span v-if="!imgs.cover">{{T('noImg')}}</span></div>
+        <div class="up-act">
+          <label class="btn" style="cursor:pointer">{{T('pick')}}<input type="file" accept="image/*" @change="upload('cover',$event)"></label>
+          <button class="btn ghost" v-if="imgs.cover" @click="delImg('cover')">{{T('remove')}}</button>
+        </div>
+      </div>
+      <div class="card"><h3>{{T('sMap')}}</h3><p class="muted">{{T('sMapD')}}</p>
+        <div class="up-prev m" :style="imgs.map?{backgroundImage:'url('+imgs.map+')'}:{}"><span v-if="!imgs.map">{{T('noImg')}}</span></div>
+        <div class="up-act">
+          <label class="btn" style="cursor:pointer">{{T('pick')}}<input type="file" accept="image/*" @change="upload('map',$event)"></label>
+          <button class="btn ghost" v-if="imgs.map" @click="delImg('map')">{{T('remove')}}</button>
+        </div>
       </div>
     </div>
    </section>
@@ -285,6 +436,36 @@ en:{tDash:"Overview",tProj:"Project",tSet:"Settings",hi1:"Good morning",hi2:"Goo
  dir:["Topic","Direction","Payload"],sent:"Sent",gasLog:"Gas",pumpLog:"Pump",cardLog:"Card scanned",brokerOk:"Connected to broker",
  hwList:[["DHT22","Temperature & humidity"],["Gas sensor","Gas alarm + buzzer"],["Relay","Pump control"],["RFID MFRC522","Card swipe opens servo"],["Servo","Door"],["LCD + OLED","On-model display"]]}
 };
+
+/* ---- chữ + dữ liệu cho tab Trang chủ (vườn thông minh) và Cài đặt ảnh ---- */
+Object.assign(L.vi,{tHome:"Trang chủ",tImg:"Cài đặt",hTitle:"Vườn thông minh",hLevel:"Vườn khỏe mạnh",hPract:"Lịch tưới nước",hWk:"Lần / ngày",
+ hPlants:"cây",hLiter:"lít/tháng",hSun:"nắng",
+ hBook:"Lịch chăm sóc",hSearch:"Nhập từ khóa tìm kiếm...",hMore:"Xem thêm",hConf:"cây đã hoàn tất",paid:"XONG",unpaid:"CHỜ",
+ hInv:"Đất đang khô, nên bón phân và tưới thêm hôm nay!",hAccept:"Chấp nhận",hAccepted:"Đã nhận",hCourse:"Khu vườn chính",hDist:"Tổng diện tích",hYards:"m²",
+ hPutt:"Độ ẩm không khí",hPutts:"%",hFw:"Cây khỏe mạnh",hStrokes:"Tuần tuổi",hSoil:"Độ ẩm đất",hPlant:"Cà chua bi",hZone:"Khu A · Nhà kính",
+ hNoMap:"Chưa có ảnh sơ đồ vườn. Vào tab Cài đặt để tải lên.",
+ wd5:["T2","T3","T4","T5","T6"],wd7:["CN","T2","T3","T4","T5","T6","T7"],
+ sImgT:"Cài đặt ảnh trang chủ",sImgD:"Ảnh được lưu ngay trong trình duyệt này (tự nén nhỏ lại).",sCover:"Ảnh bìa",sCoverD:"Ảnh nền rộng phía trên trang chủ. Nên dùng ảnh ngang (ví dụ toàn cảnh khu vườn), tỉ lệ khoảng 16:6.",
+ sMap:"Ảnh sơ đồ vườn",sMapD:"Ảnh sơ đồ/bản đồ khu vườn ở thẻ bên phải. Nên dùng ảnh dọc, tỉ lệ khoảng 3:4.",pick:"Chọn ảnh",remove:"Xóa ảnh",noImg:"Chưa có ảnh",
+ imgOk:"Đã lưu ảnh",imgBig:"Ảnh quá nặng, trình duyệt không lưu được",imgBad:"Không đọc được ảnh"});
+Object.assign(L.en,{tHome:"Home",tImg:"Settings",hTitle:"Smart Garden",hLevel:"Healthy garden",hPract:"Watering schedule",hWk:"Times / day",
+ hPlants:"plants",hLiter:"L/month",hSun:"sun",
+ hBook:"Care schedule",hSearch:"Enter your search request...",hMore:"See more",hConf:"plants completed",paid:"DONE",unpaid:"PENDING",
+ hInv:"Soil is getting dry, fertilize and water extra today!",hAccept:"Accept",hAccepted:"Accepted",hCourse:"Main garden",hDist:"Total area",hYards:"m²",
+ hPutt:"Air humidity",hPutts:"%",hFw:"Healthy plants",hStrokes:"Weeks old",hSoil:"Soil moisture",hPlant:"Cherry tomato",hZone:"Zone A · Greenhouse",
+ hNoMap:"No garden map yet. Upload one in Settings.",
+ wd5:["Mon","Tue","Wed","Thu","Fri"],wd7:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],
+ sImgT:"Home page image settings",sImgD:"Images are stored in this browser (automatically compressed).",sCover:"Cover image",sCoverD:"Wide background at the top of Home. Use a landscape image (e.g. a garden panorama), about 16:6.",
+ sMap:"Garden map image",sMapD:"Garden layout/map in the right card. Use a portrait image, about 3:4.",pick:"Choose image",remove:"Remove",noImg:"No image yet",
+ imgOk:"Image saved",imgBig:"Image too large for browser storage",imgBad:"Can't read this image"});
+
+const PRACT=[3,0,3,4,0];   // số lần tưới T2..T6
+const BOOKINGS=[
+ {id:1,mo:{vi:"THÁNG 12",en:"DECEMBER"},dw:3,d:"30",hot:true,time:"06:00 - 06:30",loc:{vi:"Khu A, vườn rau",en:"Zone A, vegetable bed"},name:{vi:"Tưới rau cải",en:"Water leafy greens"},ic:"🥬",paid:true,n:5,cf:"6/8",c:"#5aa02c"},
+ {id:2,mo:{vi:"THÁNG 12",en:"DECEMBER"},dw:4,d:"31",time:"17:00 - 17:30",loc:{vi:"Khu B, nhà kính",en:"Zone B, greenhouse"},name:{vi:"Phun sương lan",en:"Mist orchids"},ic:"🌸",paid:false,n:3,cf:"4/4",c:"#c76a9a"},
+ {id:3,mo:{vi:"THÁNG 1",en:"JANUARY"},dw:5,d:"01",time:"07:00 - 08:00",loc:{vi:"Khu A, vườn rau",en:"Zone A, vegetable bed"},invite:true,from:{vi:"Hệ thống",en:"System"},name:{vi:"Bón phân cà chua",en:"Fertilize tomatoes"},ic:"🍅",c:"#d9503a"},
+ {id:4,mo:{vi:"THÁNG 1",en:"JANUARY"},dw:6,d:"02",time:"16:00 - 16:30",loc:{vi:"Khu C, sân thượng",en:"Zone C, rooftop"},name:{vi:"Cắt tỉa hoa hồng",en:"Prune roses"},ic:"🌹",paid:true,n:3,cf:"4/6",c:"#c0504d"}
+];
 
 /* ============ 3. ỨNG DỤNG VUE ============ */
 createApp({
@@ -376,7 +557,35 @@ createApp({
     const form=reactive({name:CFG.name,broker:CFG.broker,base:CFG.base,gasTh:CFG.gasTh});
     const saveSettings=()=>{store.set("name",form.name);store.set("broker",form.broker);store.set("base",String(form.base).replace(/\/+$/,""));store.set("gasTh",form.gasTh);location.reload()};
 
-    return {lang,tab,T,tv,fmt,toggleLang,s,logs,metric,type,online,connKey,banner,send,isOn,toastOn,toastMsg,
+    // ---- Trang chủ + upload ảnh ----
+    const imgs=reactive({cover:store.get("img_cover",""),map:store.get("img_map","")});
+    const pday=ref(3), bq=ref(""), accepted=ref(false);
+    const bookGroups=computed(()=>{
+      const q=bq.value.trim().toLowerCase(), out=[];
+      BOOKINGS.filter(b=>!q||(b.name[lang.value]+" "+(b.from?b.from[lang.value]:"")).toLowerCase().includes(q)).forEach(b=>{
+        let g=out.find(x=>x.mo.en===b.mo.en); if(!g){g={mo:b.mo,items:[]};out.push(g)} g.items.push(b)});
+      return out;
+    });
+    const readImg=(file,max)=>new Promise((res,rej)=>{
+      const r=new FileReader();
+      r.onload=()=>{const im=new Image();
+        im.onload=()=>{const sc=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement("canvas");
+          c.width=Math.round(im.width*sc);c.height=Math.round(im.height*sc);
+          c.getContext("2d").drawImage(im,0,0,c.width,c.height);res(c.toDataURL("image/webp",.85))};
+        im.onerror=rej;im.src=r.result};
+      r.onerror=rej;r.readAsDataURL(file)});
+    async function upload(kind,e){
+      const f=e.target.files[0];e.target.value="";if(!f)return;
+      try{
+        const d=await readImg(f,kind==="cover"?1800:1000);
+        try{localStorage.setItem("img_"+kind,d)}catch(x){toast(T("imgBig"));return}
+        imgs[kind]=d;toast(T("imgOk"));
+      }catch(x){toast(T("imgBad"))}
+    }
+    function delImg(kind){imgs[kind]="";try{localStorage.removeItem("img_"+kind)}catch(e){}}
+
+    return {imgs,upload,delImg,PRACT,pday,bq,accepted,bookGroups,
+      lang,tab,T,tv,fmt,toggleLang,s,logs,metric,type,online,connKey,banner,send,isOn,toastOn,toastMsg,
       m,series,pts,linePts,areaPts,last,isAlarm,gauges,donuts,greet,brokerShort,txt,saveText,form,saveSettings,
       CFG,METRICS,CONTROLS,TOPICS};
   }
